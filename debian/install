@@ -1,0 +1,4 @@
+branding/os-release usr/lib
+branding/smix.txt usr/share/smix
+branding/config.jsonc etc/xdg/fastfetch
+branding/smix-logo.png usr/share/pixmaps

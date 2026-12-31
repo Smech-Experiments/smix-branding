@@ -1,0 +1,26 @@
+{
+  "logo": {
+    "type": "file",
+    "source": "/usr/share/smix/smix.txt",
+    "padding": { "top": 1, "left": 1, "right": 3 }
+  },
+  "display": { "separator": " -> ", "color": { "keys": "yellow", "title": "yellow" } },
+  "modules": [
+    "title",
+    "separator",
+    { "type": "os", "key": "OS" },
+    { "type": "kernel", "key": "Kernel" },
+    { "type": "uptime", "key": "Uptime" },
+    { "type": "packages", "key": "Packages" },
+    { "type": "de", "key": "DE" },
+    { "type": "wm", "key": "WM" },
+    { "type": "shell", "key": "Shell" },
+    { "type": "terminal", "key": "Terminal" },
+    { "type": "cpu", "key": "CPU" },
+    { "type": "gpu", "key": "GPU" },
+    { "type": "memory", "key": "Memory" },
+    { "type": "disk", "key": "Disk", "folders": "/" },
+    "break",
+    "colors"
+  ]
+}

@@ -1,0 +1,10 @@
+NAME="Smix"
+PRETTY_NAME="Smix"
+ID=smix
+ID_LIKE="ubuntu debian"
+VERSION_CODENAME=tenacious
+UBUNTU_CODENAME=tenacious
+LOGO=smix-logo
+ANSI_COLOR="0;33"
+HOME_URL="https://github.com/Smech-Experiments/smix"
+BUG_REPORT_URL="https://github.com/Smech-Experiments/smix/issues"
