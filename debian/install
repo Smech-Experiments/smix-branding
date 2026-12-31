@@ -2,3 +2,12 @@ branding/os-release usr/lib
 branding/smix.txt usr/share/smix
 branding/config.jsonc etc/xdg/fastfetch
 branding/smix-logo.png usr/share/pixmaps
+branding/icons/16x16/smix-mascot.png usr/share/icons/hicolor/16x16/apps
+branding/icons/22x22/smix-mascot.png usr/share/icons/hicolor/22x22/apps
+branding/icons/24x24/smix-mascot.png usr/share/icons/hicolor/24x24/apps
+branding/icons/32x32/smix-mascot.png usr/share/icons/hicolor/32x32/apps
+branding/icons/48x48/smix-mascot.png usr/share/icons/hicolor/48x48/apps
+branding/icons/64x64/smix-mascot.png usr/share/icons/hicolor/64x64/apps
+branding/icons/128x128/smix-mascot.png usr/share/icons/hicolor/128x128/apps
+branding/icons/256x256/smix-mascot.png usr/share/icons/hicolor/256x256/apps
+branding/icons/512x512/smix-mascot.png usr/share/icons/hicolor/512x512/apps

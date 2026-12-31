@@ -1,6 +1,6 @@
 # Smix branding
 
-The logo, terminal art, `os-release` and fastfetch setup of [Smix](https://github.com/Smech-Experiments/smix),
+The logo, mascot icon, terminal art, `os-release` and fastfetch setup of [Smix](https://github.com/Smech-Experiments/smix),
 packaged as `smix-branding`.
 
 ```

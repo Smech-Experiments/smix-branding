@@ -1,3 +1,9 @@
+smix-branding (0.2.0) tenacious; urgency=medium
+
+  * Add the smix-mascot icon (the mascot alone) for the desktop.
+
+ -- Smech <smech@smech.xyz>  Thu, 31 Dec 2026 21:57:34 +0200
+
 smix-branding (0.1.0) tenacious; urgency=medium
 
   * First version: logo, os-release and fastfetch configuration.
