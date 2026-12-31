@@ -1,7 +1,7 @@
 target/
 preview.png
 debian/.debhelper/
-debian/smixdentity/
+debian/smix-branding/
 debian/files
 debian/*.substvars
 debian/*.debhelper*
