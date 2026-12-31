@@ -1,4 +1,4 @@
-smixdentity (0.1.0) tenacious; urgency=medium
+smix-branding (0.1.0) tenacious; urgency=medium
 
   * First version: logo, os-release and fastfetch configuration.
 

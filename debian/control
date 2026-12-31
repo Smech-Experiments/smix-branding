@@ -1,5 +1,5 @@
-Source: smixdentity
-Section: metapackages
+Source: smix-branding
+Section: misc
 Priority: optional
 Maintainer: Smech <smech@smech.xyz>
 Build-Depends:
@@ -8,14 +8,14 @@ Standards-Version: 4.7.4
 Homepage: https://github.com/Smech-Experiments/smix-branding
 Rules-Requires-Root: no
 
-Package: smixdentity
+Package: smix-branding
 Architecture: all
 Depends:
  ${misc:Depends},
  fastfetch,
  smix,
 Description: identity of the Smix distribution
- Pulls in what makes an installation Smix and provides its identity: the
- logo, the os-release file and the fastfetch configuration.
+ Provides what makes an installation recognizably Smix: the logo, the
+ os-release file and the fastfetch configuration.
  .
  Ubuntu's os-release is diverted while this package is installed.

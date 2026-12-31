@@ -1,14 +1,14 @@
 # Smix branding
 
 The logo, terminal art, `os-release` and fastfetch setup of [Smix](https://github.com/Smech-Experiments/smix),
-packaged as `smixdentity`.
+packaged as `smix-branding`.
 
 ```
 dpkg-buildpackage -us -uc -b
-sudo dpkg -i ../smixdentity_*_all.deb    # needs smix and fastfetch installed
+sudo dpkg -i ../smix-branding_*_all.deb    # needs smix and fastfetch installed
 ```
 
-`smixdentity` moves Ubuntu's `/usr/lib/os-release` aside with `dpkg-divert`, and puts it back when removed.
+`smix-branding` moves Ubuntu's `/usr/lib/os-release` aside with `dpkg-divert`, and puts it back when removed.
 
 ## License
 

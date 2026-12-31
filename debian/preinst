@@ -3,6 +3,6 @@ set -e
 # --no-rename: the file never goes missing. base-files updates then land in the .ubuntu copy.
 if [ "$1" = install ] || [ "$1" = upgrade ]; then
     [ -e /usr/lib/os-release.ubuntu ] || cp -a /usr/lib/os-release /usr/lib/os-release.ubuntu
-    dpkg-divert --package smixdentity --add --no-rename --divert /usr/lib/os-release.ubuntu /usr/lib/os-release
+    dpkg-divert --package smix-branding --add --no-rename --divert /usr/lib/os-release.ubuntu /usr/lib/os-release
 fi
 #DEBHELPER#
